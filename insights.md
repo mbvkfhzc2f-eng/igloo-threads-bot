@@ -1,5 +1,5 @@
 # igloo collective Threads istatistikleri
-Son güncelleme: 04.12.2026 08:31 (Türkiye saati) · 82 gönderi · toplam 5.879 görüntülenme · etkileşim oranı %0.9
+Son güncelleme: 04.12.2026 09:12 (Türkiye saati) · 82 gönderi · toplam 5.880 görüntülenme · etkileşim oranı %0.9
 Takipçi: **544** (2026-11-17 tarihinden beri +40)
 
 Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. Yorum sayısına botun kendi ilk yorumu dahil değil. Tablolar gönderi başına ortalama etkileşime göre sıralı. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.
