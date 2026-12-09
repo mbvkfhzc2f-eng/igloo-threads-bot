@@ -1,5 +1,5 @@
 # igloo collective Threads istatistikleri
-Son güncelleme: 09.12.2026 09:12 (Türkiye saati) · 107 gönderi · toplam 6.626 görüntülenme · etkileşim oranı %1.0
+Son güncelleme: 09.12.2026 21:21 (Türkiye saati) · 112 gönderi · toplam 6.732 görüntülenme · etkileşim oranı %1.1
 Takipçi: **545** (2026-11-17 tarihinden beri +41)
 
 Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. Yorum sayısına botun kendi ilk yorumu dahil değil. Tablolar gönderi başına ortalama etkileşime göre sıralı. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.
@@ -11,22 +11,22 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Açılış | 1 | 102 | 2.0 | 0.0 | %2.0 |
 | Marka Masası | 3 | 60 | 0.0 | 1.3 | %2.8 |
 | İtiraf Köşesi | 3 | 106 | 0.0 | 1.3 | %1.3 |
-| Tamamla | 4 | 63 | 0.0 | 1.2 | %2.0 |
-| Akşam Sohbeti | 18 | 70 | 0.2 | 0.8 | %1.4 |
-| Doğru mu Yanlış mı? | 3 | 82 | 0.0 | 1.0 | %1.2 |
+| Tamamla | 4 | 64 | 0.0 | 1.2 | %2.0 |
+| Doğru mu Yanlış mı? | 4 | 64 | 0.2 | 0.8 | %1.6 |
 | Popüler Olmayan Görüş | 3 | 36 | 0.3 | 0.7 | %2.8 |
 | POV | 3 | 42 | 1.0 | 0.0 | %2.4 |
+| Akşam Sohbeti | 19 | 67 | 0.2 | 0.7 | %1.4 |
 | Tanıdık Gelecek | 3 | 26 | 0.0 | 0.7 | %2.5 |
 | Pazar Okuması | 3 | 99 | 0.7 | 0.0 | %0.7 |
-| Günün Notu | 20 | 61 | 0.5 | 0.1 | %1.0 |
+| Günün Notu | 21 | 60 | 0.4 | 0.1 | %1.0 |
 | Sahne Arkası | 3 | 60 | 0.3 | 0.0 | %0.6 |
 | Teklif Kutusu | 3 | 42 | 0.3 | 0.0 | %0.8 |
 | Kaydet Listesi | 3 | 69 | 0.3 | 0.0 | %0.5 |
 | Haftanın Özeti | 3 | 90 | 0.3 | 0.0 | %0.4 |
 | Gayriresmî Sözlük | 3 | 30 | 0.3 | 0.0 | %1.1 |
-| Sektör Sözlüğü | 21 | 57 | 0.2 | 0.0 | %0.4 |
-| Creator Masası | 3 | 74 | 0.0 | 0.0 | %0.0 |
-| Kırmızı Bayrak | 2 | 48 | 0.0 | 0.0 | %0.0 |
+| Sektör Sözlüğü | 22 | 56 | 0.2 | 0.0 | %0.4 |
+| Creator Masası | 3 | 75 | 0.0 | 0.0 | %0.0 |
+| Kırmızı Bayrak | 3 | 34 | 0.0 | 0.0 | %0.0 |
 | Özel Gün | 2 | 28 | 0.0 | 0.0 | %0.0 |
 
 ## Saate göre
@@ -34,11 +34,11 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Saat | Gönderi | Ort. görüntülenme | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|
 | 08:45 | 1 | 102 | 2.0 | 0.0 | %2.0 |
-| 21:00 | 21 | 73 | 0.2 | 0.7 | %1.2 |
-| 13:00 | 21 | 51 | 0.2 | 0.6 | %1.7 |
-| 18:00 | 21 | 69 | 0.2 | 0.3 | %0.9 |
-| 09:00 | 22 | 58 | 0.4 | 0.1 | %0.9 |
-| 11:00 | 21 | 57 | 0.2 | 0.0 | %0.4 |
+| 21:00 | 22 | 70 | 0.2 | 0.6 | %1.2 |
+| 13:00 | 22 | 49 | 0.2 | 0.6 | %1.7 |
+| 18:00 | 22 | 67 | 0.3 | 0.3 | %0.9 |
+| 09:00 | 23 | 57 | 0.4 | 0.1 | %1.0 |
+| 11:00 | 22 | 56 | 0.2 | 0.0 | %0.4 |
 
 ## En çok etkileşim alan 10 gönderi
 
@@ -52,5 +52,5 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | 63 | 2026-11-29 13:00 | İtiraf Köşesi | 84 | 0 | 4 | İtiraf köşesi 🤫 |
 | 3 | 2026-11-17 13:00 | Tamamla | 146 | 0 | 3 | Tamamla 👇 |
 | 27 | 2026-11-22 11:00 | Sektör Sözlüğü | 269 | 3 | 0 | Sektör sözlüğü 📖 |
-| 31 | 2026-11-23 09:00 | Günün Notu | 124 | 2 | 0 | Günün notu · içerik üreticileri için 💙 |
+| 31 | 2026-11-23 09:00 | Günün Notu | 125 | 2 | 0 | Günün notu · içerik üreticileri için 💙 |
 | 48 | 2026-11-26 13:00 | Popüler Olmayan Görüş | 35 | 1 | 2 | Popüler olmayan görüş 🔥 |
