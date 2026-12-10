@@ -1,6 +1,6 @@
 # igloo collective Threads istatistikleri
-Son güncelleme: 09.12.2026 21:21 (Türkiye saati) · 112 gönderi · toplam 6.732 görüntülenme · etkileşim oranı %1.1
-Takipçi: **545** (2026-11-17 tarihinden beri +41)
+Son güncelleme: 10.12.2026 09:12 (Türkiye saati) · 112 gönderi · toplam 6.796 görüntülenme · etkileşim oranı %1.0
+Takipçi: **544** (2026-11-17 tarihinden beri +40)
 
 Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. Yorum sayısına botun kendi ilk yorumu dahil değil. Tablolar gönderi başına ortalama etkileşime göre sıralı. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.
 
@@ -8,16 +8,16 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 
 | Seri | Gönderi | Ort. görüntülenme | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|
-| Açılış | 1 | 102 | 2.0 | 0.0 | %2.0 |
+| Açılış | 1 | 103 | 2.0 | 0.0 | %1.9 |
 | Marka Masası | 3 | 60 | 0.0 | 1.3 | %2.8 |
 | İtiraf Köşesi | 3 | 106 | 0.0 | 1.3 | %1.3 |
-| Tamamla | 4 | 64 | 0.0 | 1.2 | %2.0 |
-| Doğru mu Yanlış mı? | 4 | 64 | 0.2 | 0.8 | %1.6 |
+| Tamamla | 4 | 64 | 0.0 | 1.2 | %1.9 |
+| Doğru mu Yanlış mı? | 4 | 69 | 0.2 | 0.8 | %1.5 |
 | Popüler Olmayan Görüş | 3 | 36 | 0.3 | 0.7 | %2.8 |
 | POV | 3 | 42 | 1.0 | 0.0 | %2.4 |
-| Akşam Sohbeti | 19 | 67 | 0.2 | 0.7 | %1.4 |
+| Akşam Sohbeti | 19 | 68 | 0.2 | 0.7 | %1.4 |
 | Tanıdık Gelecek | 3 | 26 | 0.0 | 0.7 | %2.5 |
-| Pazar Okuması | 3 | 99 | 0.7 | 0.0 | %0.7 |
+| Pazar Okuması | 3 | 100 | 0.7 | 0.0 | %0.7 |
 | Günün Notu | 21 | 60 | 0.4 | 0.1 | %1.0 |
 | Sahne Arkası | 3 | 60 | 0.3 | 0.0 | %0.6 |
 | Teklif Kutusu | 3 | 42 | 0.3 | 0.0 | %0.8 |
@@ -25,18 +25,18 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Haftanın Özeti | 3 | 90 | 0.3 | 0.0 | %0.4 |
 | Gayriresmî Sözlük | 3 | 30 | 0.3 | 0.0 | %1.1 |
 | Sektör Sözlüğü | 22 | 56 | 0.2 | 0.0 | %0.4 |
-| Creator Masası | 3 | 75 | 0.0 | 0.0 | %0.0 |
-| Kırmızı Bayrak | 3 | 34 | 0.0 | 0.0 | %0.0 |
+| Creator Masası | 3 | 76 | 0.0 | 0.0 | %0.0 |
+| Kırmızı Bayrak | 3 | 35 | 0.0 | 0.0 | %0.0 |
 | Özel Gün | 2 | 28 | 0.0 | 0.0 | %0.0 |
 
 ## Saate göre
 
 | Saat | Gönderi | Ort. görüntülenme | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|
-| 08:45 | 1 | 102 | 2.0 | 0.0 | %2.0 |
-| 21:00 | 22 | 70 | 0.2 | 0.6 | %1.2 |
+| 08:45 | 1 | 103 | 2.0 | 0.0 | %1.9 |
+| 21:00 | 22 | 71 | 0.2 | 0.6 | %1.2 |
 | 13:00 | 22 | 49 | 0.2 | 0.6 | %1.7 |
-| 18:00 | 22 | 67 | 0.3 | 0.3 | %0.9 |
+| 18:00 | 22 | 68 | 0.3 | 0.3 | %0.9 |
 | 09:00 | 23 | 57 | 0.4 | 0.1 | %1.0 |
 | 11:00 | 22 | 56 | 0.2 | 0.0 | %0.4 |
 
