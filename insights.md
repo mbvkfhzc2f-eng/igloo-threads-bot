@@ -1,6 +1,6 @@
 # igloo collective Threads istatistikleri
-Son güncelleme: 10.12.2026 23:06 (Türkiye saati) · 117 gönderi · toplam 6.879 görüntülenme · etkileşim oranı %1.1
-Takipçi: **545** (2026-11-17 tarihinden beri +41)
+Son güncelleme: 11.12.2026 09:12 (Türkiye saati) · 117 gönderi · toplam 6.910 görüntülenme · etkileşim oranı %1.1
+Takipçi: **544** (2026-11-17 tarihinden beri +40)
 
 Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. Yorum sayısına botun kendi ilk yorumu dahil değil. Tablolar gönderi başına ortalama etkileşime göre sıralı. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.
 
@@ -12,21 +12,21 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Marka Masası | 3 | 60 | 0.0 | 1.3 | %2.8 |
 | İtiraf Köşesi | 3 | 106 | 0.0 | 1.3 | %1.3 |
 | Tamamla | 4 | 64 | 0.0 | 1.2 | %1.9 |
-| Popüler Olmayan Görüş | 4 | 30 | 0.8 | 0.5 | %4.2 |
+| Popüler Olmayan Görüş | 4 | 31 | 0.8 | 0.5 | %4.1 |
+| Akşam Sohbeti | 20 | 65 | 0.3 | 0.7 | %1.5 |
 | Doğru mu Yanlış mı? | 4 | 70 | 0.2 | 0.8 | %1.4 |
 | POV | 3 | 42 | 1.0 | 0.0 | %2.4 |
-| Akşam Sohbeti | 20 | 65 | 0.2 | 0.7 | %1.4 |
 | Tanıdık Gelecek | 3 | 26 | 0.0 | 0.7 | %2.5 |
 | Pazar Okuması | 3 | 100 | 0.7 | 0.0 | %0.7 |
 | Günün Notu | 22 | 59 | 0.5 | 0.1 | %1.1 |
+| Sahne Arkası | 4 | 50 | 0.5 | 0.0 | %1.0 |
+| Kırmızı Bayrak | 3 | 36 | 0.3 | 0.0 | %0.9 |
 | Teklif Kutusu | 3 | 42 | 0.3 | 0.0 | %0.8 |
 | Kaydet Listesi | 3 | 70 | 0.3 | 0.0 | %0.5 |
 | Haftanın Özeti | 3 | 91 | 0.3 | 0.0 | %0.4 |
 | Gayriresmî Sözlük | 3 | 30 | 0.3 | 0.0 | %1.1 |
-| Sahne Arkası | 4 | 48 | 0.2 | 0.0 | %0.5 |
-| Sektör Sözlüğü | 23 | 54 | 0.2 | 0.0 | %0.4 |
+| Sektör Sözlüğü | 23 | 54 | 0.2 | 0.0 | %0.5 |
 | Creator Masası | 3 | 76 | 0.0 | 0.0 | %0.0 |
-| Kırmızı Bayrak | 3 | 36 | 0.0 | 0.0 | %0.0 |
 | Özel Gün | 2 | 28 | 0.0 | 0.0 | %0.0 |
 
 ## Saate göre
@@ -34,11 +34,11 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Saat | Gönderi | Ort. görüntülenme | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|
 | 08:45 | 1 | 103 | 2.0 | 0.0 | %1.9 |
-| 13:00 | 23 | 48 | 0.3 | 0.6 | %1.8 |
-| 21:00 | 23 | 68 | 0.2 | 0.6 | %1.2 |
-| 18:00 | 23 | 66 | 0.3 | 0.3 | %0.9 |
+| 13:00 | 23 | 48 | 0.3 | 0.6 | %1.9 |
+| 21:00 | 23 | 69 | 0.3 | 0.6 | %1.3 |
+| 18:00 | 23 | 66 | 0.3 | 0.3 | %1.0 |
 | 09:00 | 24 | 56 | 0.4 | 0.1 | %1.0 |
-| 11:00 | 23 | 54 | 0.2 | 0.0 | %0.4 |
+| 11:00 | 23 | 54 | 0.2 | 0.0 | %0.5 |
 
 ## En çok etkileşim alan 10 gönderi
 
