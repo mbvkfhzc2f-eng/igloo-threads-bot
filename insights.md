@@ -1,6 +1,6 @@
 # igloo collective Threads istatistikleri
-Son güncelleme: 12.12.2026 00:21 (Türkiye saati) · 122 gönderi · toplam 7.061 görüntülenme · etkileşim oranı %1.1
-Takipçi: **544** (2026-11-17 tarihinden beri +40)
+Son güncelleme: 12.12.2026 09:12 (Türkiye saati) · 122 gönderi · toplam 7.084 görüntülenme · etkileşim oranı %1.1
+Takipçi: **545** (2026-11-17 tarihinden beri +41)
 
 Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. Yorum sayısına botun kendi ilk yorumu dahil değil. Tablolar gönderi başına ortalama etkileşime göre sıralı. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.
 
@@ -17,7 +17,7 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | POV | 3 | 42 | 1.0 | 0.0 | %2.4 |
 | Akşam Sohbeti | 21 | 64 | 0.3 | 0.7 | %1.5 |
 | Pazar Okuması | 3 | 100 | 0.7 | 0.0 | %0.7 |
-| Günün Notu | 23 | 57 | 0.5 | 0.1 | %1.1 |
+| Günün Notu | 23 | 58 | 0.5 | 0.1 | %1.1 |
 | Sahne Arkası | 4 | 52 | 0.5 | 0.0 | %1.0 |
 | Tanıdık Gelecek | 4 | 24 | 0.0 | 0.5 | %2.1 |
 | Kırmızı Bayrak | 3 | 37 | 0.3 | 0.0 | %0.9 |
@@ -25,7 +25,7 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Haftanın Özeti | 3 | 91 | 0.3 | 0.0 | %0.4 |
 | Gayriresmî Sözlük | 3 | 30 | 0.3 | 0.0 | %1.1 |
 | Sektör Sözlüğü | 24 | 53 | 0.2 | 0.0 | %0.5 |
-| Teklif Kutusu | 4 | 36 | 0.2 | 0.0 | %0.7 |
+| Teklif Kutusu | 4 | 38 | 0.2 | 0.0 | %0.7 |
 | Creator Masası | 3 | 77 | 0.0 | 0.0 | %0.0 |
 | Özel Gün | 2 | 28 | 0.0 | 0.0 | %0.0 |
 
