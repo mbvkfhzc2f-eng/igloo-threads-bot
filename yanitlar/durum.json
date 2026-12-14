@@ -1,17 +1,17 @@
 {
- "istek": "2026-12-14T12:17:52Z",
- "son_arama": "2026-12-14T12:18:03Z",
+ "istek": "2026-12-14T17:18:16Z",
+ "son_arama": "2026-12-14T17:18:25Z",
  "sorgu": 0,
  "sonuc": 0,
  "kendi_gonderisi": 0,
  "onay": false,
- "yorum": 18,
+ "yorum": 16,
  "arama_aday": 0,
  "takip_aday": 1,
  "aday": 1,
  "genis": false,
  "genis_aday": 0,
- "hata": "1 sorgu başarısız. İlki: \"influencer ajansı\" (RECENT): Threads API 403 (keyword_search): {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"THApiException\",\"fbtrace_id\":\"AmErRRAHyrscqtL31Y5G7wG\"}}",
+ "hata": "1 sorgu başarısız. İlki: \"influencer ajansı\" (RECENT): Threads API 403 (keyword_search): {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"THApiException\",\"fbtrace_id\":\"A0hyP2UCorEw7yST8-nMtgI\"}}",
  "takip_hata": null,
  "not": "Anahtar kelime araması çalışmadı: token'da threads_keyword_search izni yok. \"Threads yanıtları için Meta onayı\" rehberinin 1. ve 2. adımlarını uygula."
 }
