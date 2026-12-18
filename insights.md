@@ -1,5 +1,5 @@
 # igloo collective Threads istatistikleri
-Son güncelleme: 18.12.2026 09:13 (Türkiye saati) · 152 gönderi · toplam 8.093 görüntülenme · etkileşim oranı %1.4
+Son güncelleme: 18.12.2026 13:46 (Türkiye saati) · 155 gönderi · toplam 8.122 görüntülenme · etkileşim oranı %1.4
 Takipçi: **546** (2026-11-17 tarihinden beri +42)
 
 Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. Yorum sayısına botun kendi ilk yorumu dahil değil. Tablolar gönderi başına ortalama etkileşime göre sıralı. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.
@@ -15,18 +15,18 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Tamamla | 5 | 61 | 0.2 | 1.0 | %2.0 |
 | Akşam Sohbeti | 26 | 58 | 0.4 | 0.6 | %1.7 |
 | Doğru mu Yanlış mı? | 5 | 68 | 0.2 | 0.8 | %1.5 |
-| Popüler Olmayan Görüş | 5 | 32 | 0.6 | 0.4 | %3.2 |
-| Günün Notu | 29 | 53 | 0.6 | 0.1 | %1.4 |
+| Popüler Olmayan Görüş | 5 | 32 | 0.6 | 0.4 | %3.1 |
+| Günün Notu | 30 | 51 | 0.6 | 0.2 | %1.6 |
 | Teklif Kutusu | 4 | 44 | 0.8 | 0.0 | %1.7 |
 | Pazar Okuması | 4 | 79 | 0.8 | 0.0 | %1.0 |
-| Haftanın Özeti | 4 | 76 | 0.2 | 0.5 | %1.0 |
-| Tanıdık Gelecek | 4 | 26 | 0.0 | 0.5 | %1.9 |
+| Haftanın Özeti | 4 | 77 | 0.2 | 0.5 | %1.0 |
 | Sahne Arkası | 5 | 48 | 0.4 | 0.0 | %0.8 |
+| Tanıdık Gelecek | 5 | 21 | 0.0 | 0.4 | %1.9 |
 | Creator Masası | 4 | 62 | 0.2 | 0.0 | %0.4 |
 | Kırmızı Bayrak | 4 | 34 | 0.2 | 0.0 | %0.7 |
-| Kaydet Listesi | 4 | 64 | 0.2 | 0.0 | %0.4 |
+| Kaydet Listesi | 4 | 65 | 0.2 | 0.0 | %0.4 |
 | Gayriresmî Sözlük | 4 | 30 | 0.2 | 0.0 | %0.8 |
-| Sektör Sözlüğü | 30 | 49 | 0.2 | 0.0 | %0.5 |
+| Sektör Sözlüğü | 31 | 47 | 0.2 | 0.0 | %0.5 |
 | Özel Gün | 2 | 28 | 0.0 | 0.0 | %0.0 |
 
 ## Saate göre
@@ -34,11 +34,11 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Saat | Gönderi | Ort. görüntülenme | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|
 | 08:45 | 1 | 103 | 2.0 | 0.0 | %1.9 |
-| 13:00 | 30 | 45 | 0.4 | 0.7 | %2.5 |
+| 13:00 | 31 | 43 | 0.4 | 0.7 | %2.5 |
 | 21:00 | 30 | 60 | 0.4 | 0.6 | %1.6 |
-| 09:00 | 31 | 51 | 0.5 | 0.1 | %1.4 |
+| 09:00 | 32 | 50 | 0.5 | 0.2 | %1.5 |
 | 18:00 | 30 | 60 | 0.4 | 0.3 | %1.2 |
-| 11:00 | 30 | 49 | 0.2 | 0.0 | %0.5 |
+| 11:00 | 31 | 47 | 0.2 | 0.0 | %0.5 |
 
 ## En çok etkileşim alan 10 gönderi
 
