@@ -1,6 +1,6 @@
 # igloo collective Threads istatistikleri
-Son güncelleme: 01.01.2027 16:08 (Türkiye saati) · 197 gönderi · toplam 9.179 görüntülenme · etkileşim oranı %1.4
-Takipçi: **544** (2026-11-17 tarihinden beri +40)
+Son güncelleme: 02.01.2027 09:12 (Türkiye saati) · 197 gönderi · toplam 9.204 görüntülenme · etkileşim oranı %1.4
+Takipçi: **543** (2026-11-17 tarihinden beri +39)
 
 Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. Yorum sayısına botun kendi ilk yorumu dahil değil. Tablolar gönderi başına ortalama etkileşime göre sıralı. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.
 
@@ -15,12 +15,12 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 | Doğru mu Yanlış mı? | 5 | 69 | 0.2 | 0.8 | %1.4 |
 | Marka Masası | 6 | 46 | 0.2 | 0.7 | %2.2 |
 | Akşam Sohbeti | 35 | 49 | 0.3 | 0.5 | %1.7 |
-| Popüler Olmayan Görüş | 7 | 27 | 0.6 | 0.3 | %3.2 |
+| Popüler Olmayan Görüş | 7 | 28 | 0.6 | 0.3 | %3.1 |
 | Haftanın Özeti | 6 | 57 | 0.5 | 0.3 | %1.5 |
 | Günün Notu | 35 | 48 | 0.5 | 0.2 | %1.6 |
 | Tanıdık Gelecek | 5 | 24 | 0.2 | 0.4 | %2.5 |
 | Sahne Arkası | 6 | 48 | 0.5 | 0.0 | %1.1 |
-| Teklif Kutusu | 6 | 37 | 0.5 | 0.0 | %1.4 |
+| Teklif Kutusu | 6 | 37 | 0.5 | 0.0 | %1.3 |
 | Pazar Okuması | 6 | 59 | 0.5 | 0.0 | %0.9 |
 | Sektör Sözlüğü | 38 | 44 | 0.2 | 0.0 | %0.5 |
 | Kırmızı Bayrak | 5 | 31 | 0.2 | 0.0 | %0.7 |
@@ -36,7 +36,7 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 |---|---:|---:|---:|---:|---:|
 | 08:45 | 1 | 103 | 2.0 | 0.0 | %1.9 |
 | 13:00 | 38 | 40 | 0.4 | 0.6 | %2.4 |
-| 21:00 | 41 | 50 | 0.3 | 0.5 | %1.7 |
+| 21:00 | 41 | 51 | 0.3 | 0.5 | %1.7 |
 | 09:00 | 39 | 46 | 0.5 | 0.2 | %1.5 |
 | 18:00 | 40 | 52 | 0.3 | 0.2 | %1.1 |
 | 11:00 | 38 | 44 | 0.2 | 0.0 | %0.5 |
